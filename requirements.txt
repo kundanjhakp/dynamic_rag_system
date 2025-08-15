@@ -1,0 +1,26 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# LangChain + community compatible with Pydantic v1
+langchain==0.1.0
+langchain-community==0.0.20
+pydantic==1.10.13
+
+# ChromaDB (prebuilt wheel available for Python 3.10)
+chromadb==0.4.15
+
+python-multipart==0.0.6
+python-dotenv==1.0.0
+requests==2.31.0
+PyPDF2==3.0.1
+python-docx==1.1.0
+huggingface-hub==0.20.3
+
+# Sentence Transformers (requires PyTorch pre-installed)
+sentence-transformers==2.2.2
+
+# Numpy with wheels for Python 3.10–3.12
+numpy==1.26.4
+
+# Ensure consistent typing support
+typing-extensions==4.10.0
